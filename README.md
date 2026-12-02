@@ -20,7 +20,7 @@ M.S. Applied Mathematics & Statistics, Johns Hopkins University · Los Angeles, 
 | [Battery Cycling Data Pipeline](https://github.com/Allan-dq/battery-cycling-pipeline) | ETL, data-quality checks and anomaly detection on 119M rows of public battery-cycler data (169 cells). Reproduces the Severson 2019 early-cycle life model: RMSE 86 cycles (paper: 91) | Python · cellpy · DuckDB · MLflow · Docker |
 | [Field Robot Log Evaluation](https://github.com/Allan-dq/field-robot-log-eval) | Ingest, data-quality checks and evaluation for all 42 public GrandTour legged-robot missions (ETH Zurich), scored against a total-station prism with block-bootstrap intervals. Triage traced one mission's 12× error to a single bad ground-truth sample; a CI regression gate catches 14 of 14 seeded faults | Python · DuckDB · Parquet · evo · KISS-ICP |
 
-**More projects:** [SoCal ZIP Market Score](https://github.com/Allan-dq/socal-zip-time-market-score) (0–100 ZIP-by-period market score, nested cross-validation) · [Thai Stock Market Chatbot](https://github.com/Allan-dq/News-Retrieval-of-Thailand-Stock-Market) (LLM Q&A with live SET data)
+**More projects:** [Limit Order Book & Matching Engine](https://github.com/Allan-dq/lob-matching-engine) (C++20, price-time priority; its book-keeping replayed a full day of Nasdaq ITCH data, 263M book-changing messages, with none it could not apply) · [SoCal ZIP Market Score](https://github.com/Allan-dq/socal-zip-time-market-score) (0–100 ZIP-by-period market score, nested cross-validation) · [Thai Stock Market Chatbot](https://github.com/Allan-dq/News-Retrieval-of-Thailand-Stock-Market) (LLM Q&A with live SET data)
 
 ## Open-source contributions
 
